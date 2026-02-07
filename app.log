@@ -1,0 +1,17 @@
+2026-02-03 09:12:01 INFO  Server started on port 8080
+2026-02-03 09:12:05 INFO  Connected to database
+2026-02-03 09:13:22 WARN  Cache miss for key=user_4821
+2026-02-03 09:14:10 ERROR Failed to fetch user profile id=4821
+2026-02-03 09:14:11 ERROR Database timeout after 5000ms
+2026-02-03 09:14:12 INFO  Retrying database connection
+2026-02-03 09:15:00 INFO  Request handled path=/api/login status=200
+2026-02-03 09:13:22 WARN  Cache miss for key=user_4821
+2026-02-03 09:14:10 ERROR Failed to fetch user profile id=4821
+
+
+2026-02-03 09:15:07 WARN  Slow request path=/api/data duration=2300ms
+2026-02-03 09:16:44 ERROR Unauthorized access attempt ip=192.168.1.45
+2026-02-03 09:17:10 INFO  User logged out id=4821
+2026-02-03 09:18:55 WARN  Disk usage above 80%
+2026-02-03 09:19:02 ERROR Failed to write file /tmp/output.txt
+2026-02-03 09:20:30 INFO  Server shutting down
